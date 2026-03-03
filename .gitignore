@@ -1,0 +1,14 @@
+.idea/
+.env
+.venv/
+__pycache__/
+
+logs/
+plugins/
+config/
+
+data/
+*.parquet
+*.csv
+
+.DS_Store
